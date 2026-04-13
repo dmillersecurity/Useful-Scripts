@@ -1,5 +1,5 @@
 # Useful-Scripts
-<h1> collection of small useful scripts </h1>
+<h1> collection of small useful scripts 📜</h1>
 
 
 <h1>ssh_putty.bat: </h1>
@@ -11,7 +11,9 @@
         you can hardcode a password adding -pw $PASSWORD 
 
 </h2>
-    dependencies: 
-        -puTTY terminal emulator
+    <h1>dependencies: </h1>
+        <h2><ul>
+            <li>-puTTY terminal emulator</li>
+        </ul></h2>
 
     
